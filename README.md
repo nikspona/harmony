@@ -1,3 +1,9 @@
+## Symbolic constraint layer (this fork)
+
+This fork adds a symbolic post-processing layer that classifies Harmony's neural similarity candidates into typed alignment decisions (MATCH / UNCERTAIN / BLOCKED) using Answer Set Programming. See **[SYMBOLIC_LAYER.md](SYMBOLIC_LAYER.md)** for documentation, quickstart, and evaluation results.
+
+---
+
 ![The Harmony Project logo](https://raw.githubusercontent.com/harmonydata/brand/main/Logo/PNG/%D0%BB%D0%BE%D0%B3%D0%BE%20%D1%84%D1%83%D0%BB-05.png)
 
 <a href="https://harmonydata.ac.uk"><span align="left">🌐 harmonydata.ac.uk</span></a>

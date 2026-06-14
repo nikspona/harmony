@@ -1,5 +1,5 @@
 """
-Evaluate Harmony-only vs Harmony+Symbolic against gold_dataset.json.
+Evaluate Harmony-only vs Harmony+Symbolic against test_dataset.json.
 
 Harmony-only baseline: any pair above threshold → MATCH (no blocking, no flagging).
 Harmony+Symbolic: uses SymbolicFilter verdicts.
@@ -18,12 +18,12 @@ from harmony.symbolic import SymbolicFilter, Verdict
 from collections import defaultdict, Counter
 
 THRESHOLDS = [0.4, 0.5, 0.6, 0.7]
-GOLD_PATH = Path(__file__).parent / "gold_dataset.json"
+DATASET_PATH = Path(__file__).parent / "test_dataset.json"
 VERDICTS = ["MATCH", "UNCERTAIN", "BLOCKED"]
 
 
-def load_gold():
-    with open(GOLD_PATH) as f:
+def load_dataset():
+    with open(DATASET_PATH) as f:
         return json.load(f)
 
 
@@ -40,27 +40,27 @@ def prf(tp, fp, fn):
     return p, r, f
 
 
-def evaluate_system(gold, lookup, system_name):
+def evaluate_system(dataset, lookup, system_name):
     """
     lookup: {pair_key → verdict_str} or None (Harmony-only baseline).
     For Harmony-only: every key in lookup is MATCH; anything absent = not proposed.
     """
-    conf = defaultdict(Counter)  # conf[gold_v][pred_v] = count
+    conf = defaultdict(Counter)  # conf[expected_v][pred_v] = count
     not_proposed = 0
 
-    for e in gold:
+    for e in dataset:
         k = pair_key(e["q1_instrument"], e["q1_text"],
                      e["q2_instrument"], e["q2_text"])
-        gold_v = e["gold_verdict"]
+        expected_v = e["expected_verdict"]
         pred_v = lookup.get(k)
 
         if pred_v is None:
             not_proposed += 1
-            conf[gold_v]["NOT_PROPOSED"] += 1
+            conf[expected_v]["NOT_PROPOSED"] += 1
         else:
-            conf[gold_v][pred_v] += 1
+            conf[expected_v][pred_v] += 1
 
-    total = len(gold)
+    total = len(dataset)
     correct = sum(conf[v][v] for v in VERDICTS)
 
     return conf, correct / total if total else 0, not_proposed
@@ -80,7 +80,7 @@ def print_results(label, conf, acc, not_proposed, total):
 
 def print_confusion(label, conf):
     pred_labels = VERDICTS + ["NOT_PROPOSED"]
-    print(f"\n  Confusion matrix [{label}]  (rows=gold, cols=predicted)")
+    print(f"\n  Confusion matrix [{label}]  (rows=dataset, cols=predicted)")
     header = f"  {'':12}" + "".join(f"{p:>14}" for p in pred_labels)
     print(header)
     for g in VERDICTS:
@@ -89,16 +89,16 @@ def print_confusion(label, conf):
 
 
 def main():
-    gold = load_gold()
-    total = len(gold)
-    counts = Counter(e["gold_verdict"] for e in gold)
+    dataset = load_dataset()
+    total = len(dataset)
+    counts = Counter(e["expected_verdict"] for e in dataset)
     print(f"Gold dataset: {total} pairs")
     for v, n in counts.most_common():
         print(f"  {v:10}: {n}")
 
     # Load all needed instruments
     needed = set()
-    for e in gold:
+    for e in dataset:
         needed.add(e["q1_instrument"])
         needed.add(e["q2_instrument"])
     instruments = [i for i in example_instruments.values() if i.instrument_name in needed]
@@ -133,8 +133,8 @@ def main():
             k = pair_key(d.q1_instrument, d.q1_text, d.q2_instrument, d.q2_text)
             symbolic_lookup[k] = d.verdict.value
 
-        h_conf, h_acc, h_np = evaluate_system(gold, harmony_lookup, "Harmony-only")
-        s_conf, s_acc, s_np = evaluate_system(gold, symbolic_lookup, "Symbolic")
+        h_conf, h_acc, h_np = evaluate_system(dataset, harmony_lookup, "Harmony-only")
+        s_conf, s_acc, s_np = evaluate_system(dataset, symbolic_lookup, "Symbolic")
 
         print_results("Harmony-only", h_conf, h_acc, h_np, total)
         print_results("Harmony+Symbolic", s_conf, s_acc, s_np, total)

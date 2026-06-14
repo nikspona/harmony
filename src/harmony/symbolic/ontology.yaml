@@ -1,21 +1,28 @@
-# harmony/src/harmony/symbolic/ontology.yaml
-# Domain knowledge lives here, not in Python or ASP.
+# Domain knowledge for the symbolic constraint layer.
 #
-# External URI fields (loinc_panel, cognitive_atlas_uri) are OPTIONAL.
-# Included for future integration with LOINC registry and Cognitive Atlas.
+# Instruments are standardised questionnaires used in mental health research
+# (e.g. GAD-7 measures generalised anxiety, CES-D measures depression).
+# Each instrument maps to one or more psychological constructs — the latent
+# traits it is designed to measure.
+#
+# construct_adjacency encodes which constructs are clinically related.
+# Constructs with empty adjacency lists (e.g. adhd) are treated as disjoint
+# from all others 
+#
+# External URI fields (loinc_panel, cognitive_atlas_uri) are OPTIONAL —
+# included for future integration with LOINC and Cognitive Atlas registries.
 
 instruments:
   - patterns: ["CES_D", "CES-D"]
     constructs: [depression]
-    loinc_panel: "35149-0"      # CES-D panel — verify at loinc.org
+    loinc_panel: "35149-0"      
 
   - patterns: ["GHQ"]
-    constructs: [depression]    # simplification: GHQ measures general psychiatric morbidity;
-                                # mapped to depression — blocked by relative_anchoring anyway
+    constructs: [depression]   
 
   - patterns: ["GAD-7", "GAD7"]
     constructs: [anxiety]
-    loinc_panel: "69737-5"      # GAD-7 panel — confirmed at loinc.org
+    loinc_panel: "69737-5"     
 
   - patterns: ["SCARED"]
     constructs: [anxiety]
@@ -33,25 +40,15 @@ instruments:
     constructs: [bpd]
 
 construct_adjacency:
-  # construct → {adjacent: [...], cognitive_atlas_uri: str|null}
-  # Adjacency is symmetric; both directions listed explicitly.
-  # Citations: Kessler 2015 (depression-anxiety), De Jong Gierveld 2006 (loneliness-anxiety),
-  #            Zanarini 2003 (BPD-depression comorbidity).
   depression:
     adjacent: [anxiety, loneliness, bpd, anxiety_depression]
-    cognitive_atlas_uri: null   # verify at cognitiveatlas.org/concepts
   anxiety:
     adjacent: [depression, loneliness, anxiety_depression]
-    cognitive_atlas_uri: null   # verify at cognitiveatlas.org/concepts
   loneliness:
     adjacent: [depression, anxiety]
-    cognitive_atlas_uri: null   # not in Cognitive Atlas; use MeSH D008132 in production
   bpd:
     adjacent: [depression]
-    cognitive_atlas_uri: null   # use SNOMED 20010003 in production
   anxiety_depression:
     adjacent: [depression, anxiety]
-    cognitive_atlas_uri: null
   adhd:
-    adjacent: []                # explicitly disjoint — no documented construct overlap
-    cognitive_atlas_uri: null   # verify at cognitiveatlas.org/concepts
+    adjacent: []                

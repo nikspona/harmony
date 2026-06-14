@@ -1,9 +1,14 @@
 """
-Counterexample demo: runs Harmony then SymbolicFilter on 6 instruments,
+Counterexample demo: runs Harmony then SymbolicFilter on 8 instruments,
 prints known failure cases and a summary table, saves alignment_graph.json.
+
+KNOWN_FAILURES contains one handpicked example per constraint type — chosen
+to make each failure mode tangible (real question text, real scores). This is
+not exhaustive; systematic precision/recall measurement is in evaluate.py.
 """
 import json
 import os
+from pathlib import Path
 os.environ["HARMONY_NO_PARSING"] = "1"
 
 from harmony.examples import example_instruments
@@ -18,6 +23,7 @@ INSTRUMENT_NAMES = [
     "De Jong Gierveld Loneliness Scale English",
     "GHQ 12 English",
     "MacLean Screening Instrument for BPD English",
+    "Adult ADHD Self-Report Scale English",
 ]
 
 def load_instruments():
@@ -26,7 +32,6 @@ def load_instruments():
         if name in example_instruments:
             instruments.append(example_instruments[name])
         else:
-            # fuzzy match
             matches = [v for k, v in example_instruments.items() if name.lower() in k.lower()]
             if matches:
                 instruments.append(matches[0])
@@ -36,11 +41,12 @@ def load_instruments():
 
 
 KNOWN_FAILURES = [
-    # (q1_fragment, q2_fragment, expected_verdict, reason)
-    ("lonely",         "general sense of emptiness",  Verdict.UNCERTAIN, "adjacent_construct_domains"),
-    ("nervous",        "nervous",                     Verdict.BLOCKED,   "perspective_mismatch"),
-    ("frightened",     "frightened",                  Verdict.BLOCKED,   "perspective_mismatch"),
-    ("unhappy and depressed", "depressed",              Verdict.BLOCKED,   "relative_anchoring_mismatch"),
+    # (q1_fragment, q2_fragment, expected_verdict, rule)
+    ("lonely",              "general sense of emptiness", Verdict.UNCERTAIN, "adjacent_construct_domains"),
+    ("nervous",             "nervous",                    Verdict.BLOCKED,   "perspective_mismatch"),
+    ("frightened",          "frightened",                 Verdict.BLOCKED,   "perspective_mismatch"),
+    ("unhappy and depressed", "depressed",                Verdict.BLOCKED,   "relative_anchoring_mismatch"),
+    ("restless",            "how often do you",           Verdict.BLOCKED,   "construct_domain_disjoint"),
 ]
 
 
@@ -73,13 +79,11 @@ def main():
     print("\n" + "="*72)
     print("KNOWN HARMONY FAILURE CASES")
     print("="*72)
-    found = 0
     for frag1, frag2, expected, reason in KNOWN_FAILURES:
         d = find_decision(decisions, frag1, frag2)
         if d is None:
             print(f"\n[NOT FOUND] '{frag1}' <-> '{frag2}'")
             continue
-        found += 1
         harmony_label = "MATCH (no filter)" if abs(d.neural_score) >= 0.5 else "below threshold"
         status = "OK" if d.verdict == expected else "MISMATCH"
         print(f"\n[{status}] {d.q1_instrument!r}  vs  {d.q2_instrument!r}")
@@ -106,7 +110,7 @@ def main():
         "instruments": [i.instrument_name for i in instruments],
         "edges": [d.to_edge() for d in decisions],
     }
-    out = "/home/niks/harmony/alignment_graph.json"
+    out = Path(__file__).parent / "alignment_graph.json"
     with open(out, "w") as f:
         json.dump(graph, f, indent=2)
     print(f"\nAlignment graph saved to {out}")

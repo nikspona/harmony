@@ -1,0 +1,129 @@
+Gold dataset: 517 pairs
+  MATCH     : 398
+  BLOCKED   : 91
+  UNCERTAIN : 28
+
+Loaded 19 instruments — running Harmony...
+
+========================================================================
+
+Threshold θ = 0.4
+
+  [Harmony-only]  accuracy=0.578  not_proposed=99/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        0.72   0.75   0.73   299  119   99
+  UNCERTAIN    0.00   0.00   0.00     0    0   28
+  BLOCKED      0.00   0.00   0.00     0    0   91
+
+  [Harmony+Symbolic]  accuracy=0.809  not_proposed=99/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        1.00   0.75   0.86   299    0   99
+  UNCERTAIN    1.00   1.00   1.00    28    0    0
+  BLOCKED      1.00   1.00   1.00    91    0    0
+
+  Confusion matrix [Harmony-only]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  299             0             0            99
+  UNCERTAIN               28             0             0             0
+  BLOCKED                 91             0             0             0
+
+  Confusion matrix [Harmony+Symbolic]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  299             0             0            99
+  UNCERTAIN                0            28             0             0
+  BLOCKED                  0             0            91             0
+------------------------------------------------------------------------
+
+Threshold θ = 0.5
+
+  [Harmony-only]  accuracy=0.544  not_proposed=139/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        0.74   0.71   0.72   281   97  117
+  UNCERTAIN    0.00   0.00   0.00     0    0   28
+  BLOCKED      0.00   0.00   0.00     0    0   91
+
+  [Harmony+Symbolic]  accuracy=0.731  not_proposed=139/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        1.00   0.71   0.83   281    0  117
+  UNCERTAIN    1.00   0.79   0.88    22    0    6
+  BLOCKED      1.00   0.82   0.90    75    0   16
+
+  Confusion matrix [Harmony-only]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  281             0             0           117
+  UNCERTAIN               22             0             0             6
+  BLOCKED                 75             0             0            16
+
+  Confusion matrix [Harmony+Symbolic]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  281             0             0           117
+  UNCERTAIN                0            22             0             6
+  BLOCKED                  0             0            75            16
+------------------------------------------------------------------------
+
+Threshold θ = 0.6
+
+  [Harmony-only]  accuracy=0.476  not_proposed=218/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        0.82   0.62   0.71   246   53  152
+  UNCERTAIN    0.00   0.00   0.00     0    0   28
+  BLOCKED      0.00   0.00   0.00     0    0   91
+
+  [Harmony+Symbolic]  accuracy=0.578  not_proposed=218/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        1.00   0.62   0.76   246    0  152
+  UNCERTAIN    1.00   0.14   0.25     4    0   24
+  BLOCKED      1.00   0.54   0.70    49    0   42
+
+  Confusion matrix [Harmony-only]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  246             0             0           152
+  UNCERTAIN                4             0             0            24
+  BLOCKED                 49             0             0            42
+
+  Confusion matrix [Harmony+Symbolic]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  246             0             0           152
+  UNCERTAIN                0             4             0            24
+  BLOCKED                  0             0            49            42
+------------------------------------------------------------------------
+
+Threshold θ = 0.7
+
+  [Harmony-only]  accuracy=0.368  not_proposed=288/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        0.83   0.48   0.61   190   39  208
+  UNCERTAIN    0.00   0.00   0.00     0    0   28
+  BLOCKED      0.00   0.00   0.00     0    0   91
+
+  [Harmony+Symbolic]  accuracy=0.443  not_proposed=288/517
+  Class           P      R     F1    TP   FP   FN
+  ----------------------------------------------
+  MATCH        1.00   0.48   0.65   190    0  208
+  UNCERTAIN    1.00   0.04   0.07     1    0   27
+  BLOCKED      1.00   0.42   0.59    38    0   53
+
+  Confusion matrix [Harmony-only]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  190             0             0           208
+  UNCERTAIN                1             0             0            27
+  BLOCKED                 38             0             0            53
+
+  Confusion matrix [Harmony+Symbolic]  (rows=dataset, cols=predicted)
+                       MATCH     UNCERTAIN       BLOCKED  NOT_PROPOSED
+  MATCH                  190             0             0           208
+  UNCERTAIN                0             1             0            27
+  BLOCKED                  0             0            38            53
+------------------------------------------------------------------------
+
+Key metrics:
+  P=1.00 on BLOCKED means no valid pair was ever wrongly blocked.
+  R on MATCH shows coverage — drops at high θ due to Harmony not proposing pairs.
+  NOT_PROPOSED pairs below threshold are Harmony's recall limit, not symbolic errors.

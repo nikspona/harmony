@@ -1,14 +1,27 @@
-from __future__ import annotations
-from typing import List, Dict, Tuple
+"""
+Symbolic constraint layer for Harmony questionnaire alignment.
 
-import clingo
+Takes Harmony's neural similarity matrix and classifies each cross-instrument
+candidate pair into one of three verdicts using Answer Set Programming (ASP):
+
+  MATCH     — structurally compatible; safe to pool in meta-analysis
+  UNCERTAIN — positive neural signal but a structural incompatibility to disclose
+  BLOCKED   — structurally incoherent regardless of text similarity
+
+Constraints operate on item-level properties extracted from metadata (scale type,
+respondent perspective) and instrument-level construct membership from ontology.yaml.
+NAF (negation-as-failure) in the blocking rules requires closed-world assumption —
+"if adjacency is not asserted, it does not hold".
+ASP is used for inference, while the ontology supplies the facts.
+"""
+from typing import List, Dict, Tuple
 
 from .types import AlignmentDecision, Verdict
 from .ontology import SymbolicOntology
-from .extractors import infer_scale_type, infer_perspective
+from .infer_types import infer_scale_type, infer_perspective
 
 ASP_RULES = """
-% adjacent/2 facts injected at runtime from ontology.yaml — not hardcoded here.
+% adjacent/2 facts injected at runtime from ontology.yaml 
 
 is_blocked(I, J) :- blocked(I, J, _).
 
@@ -67,12 +80,25 @@ match(I, J) :-
 
 
 def _run_clingo(facts: str, rules: str) -> Dict[Tuple[int, int], dict]:
-    ctl = clingo.Control(["--warn=none"])
-    ctl.add("base", [], facts + "\n" + rules)
-    ctl.ground([("base", [])])
+    """Run the ASP solver and return a verdict dict keyed by (i, j) index pair.
+
+    facts  — grounded ASP facts: scale_type/2, perspective/2, construct/2,
+             scale_cardinality/2, neural_candidate/2, adjacent/2
+    rules  — ASP_RULES string (hard and soft constraints)
+
+    Returns {(i, j): {"verdict": Verdict, "reasons": [str]}} for all pairs
+    that appear in the stable model (match, blocked, or uncertain atoms).
+    """
+    try:
+        import clingo
+    except ImportError as exc:
+        raise ImportError("clingo is required: pip install clingo") from exc
+    solver = clingo.Control(["--warn=none"])
+    solver.add("base", [], facts + "\n" + rules)
+    solver.ground([("base", [])])
 
     results: Dict[Tuple[int, int], dict] = {}
-    with ctl.solve(yield_=True) as handle:
+    with solver.solve(yield_=True) as handle:
         for model in handle:
             for sym in model.symbols(shown=True):
                 name = sym.name
@@ -97,10 +123,22 @@ def _run_clingo(facts: str, rules: str) -> Dict[Tuple[int, int], dict]:
 
 
 class SymbolicFilter:
+    """Post-processing filter that classifies Harmony's neural candidates via ASP rules."""
+
     def __init__(self, ontology: SymbolicOntology | None = None):
+        """Initialise with an optional custom ontology; defaults to ontology.yaml."""
         self.ontology = ontology or SymbolicOntology()
 
     def apply(self, result, instruments, threshold: float = 0.5) -> List[AlignmentDecision]:
+        """Classify all cross-instrument candidate pairs from a Harmony MatchResult.
+
+        result      — output of match_instruments(); provides questions and similarity matrix
+        instruments — the Instrument objects passed to match_instruments()
+        threshold   — minimum |cosine score| to consider a pair a neural candidate
+
+        Returns a list of AlignmentDecision objects sorted by descending |score|.
+        Pairs below threshold or within the same instrument are not evaluated.
+        """
         questions = result.questions
         matrix = result.similarity_with_polarity
         id_to_name = {i.instrument_id: i.instrument_name for i in instruments}
