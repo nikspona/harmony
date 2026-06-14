@@ -122,7 +122,6 @@ src/harmony/symbolic/
     ontology.py       SymbolicOntology: loads YAML, emits ASP facts
     extractors.py     infer_scale_type(), infer_perspective() from item metadata
     filter.py         SymbolicFilter + ASP_RULES + _run_clingo()
-    owl_ontology.py   OwlOntology(SymbolicOntology) — production OWL/rdflib backend
 
 test_symbolic.py      counterexample demo
 build_gold.py         labeled gold dataset construction (517 pairs)
@@ -134,22 +133,13 @@ alignment_graph.json  output correspondence graph (KG edges)
 
 ## Production extension: OWL backend
 
-`ontology.yaml` already carries external URIs (`loinc_panel`, `cognitive_atlas_uri`) that map 1:1 to OWL assertions. `OwlOntology(SymbolicOntology)` is a drop-in replacement that reads these URIs and builds an rdflib graph, giving:
+`ontology.yaml` already carries `loinc_panel` and `cognitive_atlas_uri` fields for each instrument and construct. A production backend would replace the YAML loader with an rdflib OWL graph, giving:
 
-- **Subsumption** — `SocialAnxietyDisorder ⊑ AnxietyDisorder` propagates adjacency automatically
-- **External grounding** — GAD-7 → `loinc:69737-5`, constructs → Cognitive Atlas URIs
+- **Subsumption** — `SocialAnxietyDisorder ⊑ AnxietyDisorder` propagates adjacency automatically without manual enumeration
+- **External grounding** — instruments link to LOINC registry (`loinc:69737-5` for GAD-7), constructs to Cognitive Atlas URIs
 - **Interoperability** — alignments become citable against SNOMED-CT, MeSH, DSM-5
 
-The ASP inference engine stays unchanged — `OwlOntology.to_asp_facts()` emits the same `adjacent/2` facts as the YAML version. Swap the ontology instance; everything else is identical.
-
-```python
-from harmony.symbolic.owl_ontology import OwlOntology
-from harmony.symbolic import SymbolicFilter
-
-decisions = SymbolicFilter(ontology=OwlOntology()).apply(result, instruments)
-```
-
-See `owl_ontology.py` for implementation and `REPORT.md` for the full design rationale.
+The ASP inference engine is irreplaceable: OWL uses open-world assumption (OWA), but the blocking rules require closed-world reasoning — `not adjacent(C1, C2)` means "if adjacency is not asserted, it does not hold," which OWL cannot express. OWL replaces YAML as the fact source; ASP handles the inference.
 
 ---
 

@@ -12,11 +12,7 @@ class SymbolicOntology:
     Loads construct taxonomy from YAML. Authoritative source for:
     - instrument_name → constructs mapping (+ optional LOINC panel code)
     - construct adjacency graph → ASP adjacent/2 facts
-    - construct → external URI (Cognitive Atlas / MeSH) for OWL migration
-
-    Production migration: subclass as OwlOntology(SymbolicOntology), override
-    constructs_for_instrument() and to_asp_facts() using rdflib. The loinc_panel
-    and cognitive_atlas_uri YAML fields map 1:1 to OWL owl:sameAs assertions.
+    - construct → external URI (Cognitive Atlas / MeSH) for future ontology integration
     """
 
     def __init__(self, path: Path | str | None = None):

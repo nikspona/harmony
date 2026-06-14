@@ -188,57 +188,11 @@ Our system formalizes those manual constraints. The contribution is not improvin
 
 ---
 
-## 6. Production Extension: OWL Backend
-
-The 48-hour implementation uses YAML for the ontology. The `SymbolicOntology` class is designed as an interface; `OwlOntology(SymbolicOntology)` is a drop-in replacement using rdflib.
-
-**Why OWL over YAML:**
-- **Subsumption** — `SocialAnxietyDisorder ⊑ AnxietyDisorder` propagates adjacency automatically
-- **Transitivity** — `adjacent(A,B)` and `adjacent(B,C)` derives `adjacent(A,C)` without manual enumeration
-- **External grounding** — `owl:sameAs loinc:69737-5` links instruments to LOINC registry; constructs to Cognitive Atlas URIs
-- **Interoperability** — alignments become citable against SNOMED-CT, MeSH, DSM-5
-
-**Why OWL cannot replace ASP:**
-OWL uses open-world assumption (OWA). The blocking rule `not adjacent(C1, C2)` requires closed-world assumption (CWA) — "if adjacency is not asserted, it doesn't hold." OWL cannot express NAF. The ASP inference engine is irreplaceable; OWL replaces YAML as the fact source only.
-
-**The `ontology.yaml` is already OWL-ready** — every entry carries `loinc_panel` and `cognitive_atlas_uri` fields that map 1:1 to `owl:sameAs` assertions. Migration is mechanical:
-
-```python
-# Swap ontology backend; SymbolicFilter and ASP rules unchanged
-from harmony.symbolic.owl_ontology import OwlOntology
-decisions = SymbolicFilter(ontology=OwlOntology()).apply(result, instruments)
-```
-
-See `src/harmony/symbolic/owl_ontology.py` for the rdflib implementation.
-
-### Migration Path
-
-1. `OwlOntology._build_graph_from_yaml()` reads YAML URIs and builds rdflib graph programmatically
-2. Validate: `OwlOntology().to_asp_facts()` output must match `SymbolicOntology().to_asp_facts()`
-3. Enable `owl:SymmetricProperty` on `adjacentConstruct` — verify no new false blocks via evaluate.py
-4. Add `owl:TransitiveProperty` cautiously — verify coverage table holds
-5. Link to SNOMED-CT for instruments not in LOINC
-
-### REST API Integration
-
-```python
-class MatchResponse(BaseModel):
-    ...
-    alignment_decisions: List[dict] = Field(default=[],
-        description="Symbolic alignment decisions — MATCH/UNCERTAIN/BLOCKED with reasons")
-```
-
-Five lines in the API handler. Web app shows colored badges on network graph edges.
-
----
-
-## 7. Discussion
+## 6. Discussion
 
 ### Motivation for design choices
 
 Harmony is a published tool with real users, and the structural incompatibilities it misses are genuine and consequential for researchers pooling data across studies. The contribution scope here is deliberate: add a symbolic constraint layer, measure it against a labeled gold dataset, explain the design. No changes to Harmony core.
-
-The OWL backend (`OwlOntology`) was included to validate the migration path and understand where OWL adds value over a flat YAML config. The conclusion: subsumption (subclass adjacency propagation) and external grounding (LOINC, Cognitive Atlas) are the real gains; the ASP layer is irreplaceable and orthogonal. OWL as fact source, ASP as inference engine — complementary roles, not competing.
 
 The broader motivation is whether symbolic methods can add meaningful reasoning to pipelines that currently rely on pure neural similarity. In agent and RAG systems, retrieval surfaces semantically similar content — but structural compatibility is a different question that similarity cannot answer. This project is a concrete, measurable test of that hypothesis on a domain where ground truth is available.
 
@@ -246,12 +200,13 @@ The broader motivation is whether symbolic methods can add meaningful reasoning 
 
 - **Automated property extraction** — replace regex perspective detection and option-count scale inference with a small trained classifier or NLI model. The current extractors cover known patterns; a model would generalise to new instrument phrasings.
 - **Expert-curated construct graph** — the `adjacent/2` ontology is manually specified with literature citations. A data-driven adjacency graph (from clinical co-occurrence rates or a standard ontology like Cognitive Atlas) would make it auditable and updatable without code changes.
+- **OWL ontology backend** — `ontology.yaml` already carries `loinc_panel` and `cognitive_atlas_uri` fields that map 1:1 to `owl:sameAs` assertions. A production backend would replace the YAML loader with an rdflib graph, gaining subsumption (`SocialAnxietyDisorder ⊑ AnxietyDisorder` propagates adjacency automatically) and external grounding (alignments become citable against LOINC, Cognitive Atlas, SNOMED-CT). The ASP inference engine stays unchanged — OWL cannot replace it because OWL uses open-world assumption (OWA) while the blocking rules require closed-world reasoning (`not adjacent(C1, C2)` means "adjacency is not asserted, therefore it does not hold"). OWL as fact source, ASP as inference engine — complementary roles.
 - **Ontology-guided candidate generation** — before the full N×N similarity matrix is computed, restrict candidates to same-construct or adjacent-construct pairs using the ontology as a pre-filter. At instrument scale this is unnecessary; at catalogue scale (thousands of questionnaires) it becomes the bottleneck.
 - **Agent integration** — apply the same pattern (typed ontology → structured filter → neural ranking) to knowledge retrieval in agent pipelines, where the completeness guarantee of closed-world class enumeration is directly useful for tool selection and constraint checking.
 
 ---
 
-## 8. References
+## 7. References
 
 - McElroy E, Wood T, Bond R, et al. (2024). Using natural language processing to facilitate the harmonisation of mental health questionnaires: a validation study using real-world data. *BMC Psychiatry*. https://pmc.ncbi.nlm.nih.gov/articles/PMC11267737/
 - Kessler RC, et al. (2015). Anxiety and depressive disorders: interconnections and implications. *Archives of General Psychiatry*.

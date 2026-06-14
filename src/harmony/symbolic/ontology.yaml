@@ -2,7 +2,7 @@
 # Domain knowledge lives here, not in Python or ASP.
 #
 # External URI fields (loinc_panel, cognitive_atlas_uri) are OPTIONAL.
-# Ignored by SymbolicOntology (48h impl). OwlOntology reads them to emit owl:sameAs assertions.
+# Included for future integration with LOINC registry and Cognitive Atlas.
 
 instruments:
   - patterns: ["CES_D", "CES-D"]
