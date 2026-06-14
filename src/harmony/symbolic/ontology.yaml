@@ -1,0 +1,57 @@
+# harmony/src/harmony/symbolic/ontology.yaml
+# Domain knowledge lives here, not in Python or ASP.
+#
+# External URI fields (loinc_panel, cognitive_atlas_uri) are OPTIONAL.
+# Ignored by SymbolicOntology (48h impl). OwlOntology reads them to emit owl:sameAs assertions.
+
+instruments:
+  - patterns: ["CES_D", "CES-D"]
+    constructs: [depression]
+    loinc_panel: "35149-0"      # CES-D panel — verify at loinc.org
+
+  - patterns: ["GHQ"]
+    constructs: [depression]    # simplification: GHQ measures general psychiatric morbidity;
+                                # mapped to depression — blocked by relative_anchoring anyway
+
+  - patterns: ["GAD-7", "GAD7"]
+    constructs: [anxiety]
+    loinc_panel: "69737-5"      # GAD-7 panel — confirmed at loinc.org
+
+  - patterns: ["SCARED"]
+    constructs: [anxiety]
+
+  - patterns: ["RCADS"]
+    constructs: [anxiety, depression]
+
+  - patterns: ["De Jong Gierveld"]
+    constructs: [loneliness]
+
+  - patterns: ["Adult ADHD", "ASRS"]
+    constructs: [adhd]
+
+  - patterns: ["MacLean", "BPD"]
+    constructs: [bpd]
+
+construct_adjacency:
+  # construct → {adjacent: [...], cognitive_atlas_uri: str|null}
+  # Adjacency is symmetric; both directions listed explicitly.
+  # Citations: Kessler 2015 (depression-anxiety), De Jong Gierveld 2006 (loneliness-anxiety),
+  #            Zanarini 2003 (BPD-depression comorbidity).
+  depression:
+    adjacent: [anxiety, loneliness, bpd, anxiety_depression]
+    cognitive_atlas_uri: null   # verify at cognitiveatlas.org/concepts
+  anxiety:
+    adjacent: [depression, loneliness, anxiety_depression]
+    cognitive_atlas_uri: null   # verify at cognitiveatlas.org/concepts
+  loneliness:
+    adjacent: [depression, anxiety]
+    cognitive_atlas_uri: null   # not in Cognitive Atlas; use MeSH D008132 in production
+  bpd:
+    adjacent: [depression]
+    cognitive_atlas_uri: null   # use SNOMED 20010003 in production
+  anxiety_depression:
+    adjacent: [depression, anxiety]
+    cognitive_atlas_uri: null
+  adhd:
+    adjacent: []                # explicitly disjoint — no documented construct overlap
+    cognitive_atlas_uri: null   # verify at cognitiveatlas.org/concepts
