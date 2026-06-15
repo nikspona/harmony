@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   harmony:
     build: .
@@ -10,6 +8,26 @@ services:
       - PYTHONPATH=/app/src
       - HARMONY_LITE=no_transformers
     command: python -m pytest tests/ -v
+
+  symbolic-demo:
+    build: .
+    volumes:
+      - .:/app
+      - harmony_models:/root/harmony
+    environment:
+      - PYTHONPATH=/app/src
+      - HF_HOME=/root/harmony/hf
+    command: python src/harmony/symbolic/evaluation/test_symbolic.py
+
+  symbolic-eval:
+    build: .
+    volumes:
+      - .:/app
+      - harmony_models:/root/harmony
+    environment:
+      - PYTHONPATH=/app/src
+      - HF_HOME=/root/harmony/hf
+    command: python src/harmony/symbolic/evaluation/evaluate.py
 
 volumes:
   harmony_models:

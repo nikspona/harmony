@@ -21,7 +21,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets stomachaches at school"
       },
-      "neural_score": 0.9091627774208682,
+      "neural_score": 0.9091627811750167,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -38,7 +38,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about being as good as other kids"
       },
-      "neural_score": 0.894026334843761,
+      "neural_score": 0.8940264225384109,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -55,7 +55,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is scared to go to school"
       },
-      "neural_score": 0.8853346527852061,
+      "neural_score": 0.8853346076796114,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -72,7 +72,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child has nightmares about something bad happening to his/her parents"
       },
-      "neural_score": 0.8804608923082456,
+      "neural_score": 0.880460863146838,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -89,7 +89,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid to be alone in the house"
       },
-      "neural_score": 0.8716500044997963,
+      "neural_score": 0.8716499786774251,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -106,7 +106,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.8705972488127454,
+      "neural_score": 0.8705972724597151,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -123,7 +123,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is with other children or adults and he/she has to do something while they watch him/her (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.865483932882563,
+      "neural_score": 0.8654840100492637,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -140,7 +140,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about going to school"
       },
-      "neural_score": 0.8543853770370491,
+      "neural_score": 0.8543853737458353,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -157,7 +157,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries that something bad might happen to his/her parents"
       },
-      "neural_score": 0.84328652392845,
+      "neural_score": 0.8432864941096706,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -174,7 +174,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about what is going to happen in the future"
       },
-      "neural_score": 0.8303050788923099,
+      "neural_score": 0.8303050481481152,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -191,7 +191,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about sleeping alone"
       },
-      "neural_score": 0.8246681034664592,
+      "neural_score": 0.8246680665692105,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -208,7 +208,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.8173148069584817,
+      "neural_score": 0.8173147583112652,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -225,7 +225,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I worry too much"
       },
-      "neural_score": 0.8144207478718841,
+      "neural_score": 0.8144208494836284,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -240,7 +240,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets headaches when he/she is at school"
       },
-      "neural_score": 0.8137151326333928,
+      "neural_score": 0.8137151149415671,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -257,7 +257,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.8105080785740664,
+      "neural_score": 0.8105081378606733,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -274,7 +274,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is scared to go to school"
       },
-      "neural_score": 0.80594679905527,
+      "neural_score": 0.8059467762564685,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -291,7 +291,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child doesn\u2019t like to be away from his/her family"
       },
-      "neural_score": 0.8032839101766708,
+      "neural_score": 0.8032839699996567,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -308,7 +308,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": 0.8021631941327505,
+      "neural_score": 0.8021631260376144,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -325,7 +325,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets really frightened for no reason at all"
       },
-      "neural_score": 0.7990770229451839,
+      "neural_score": 0.7990770853446314,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -342,7 +342,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling unhappy and depressed?"
       },
-      "neural_score": 0.7987661187579614,
+      "neural_score": 0.7987661677951026,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -359,7 +359,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels shy with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.7981837002200289,
+      "neural_score": 0.798183734630283,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -376,7 +376,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is shy"
       },
-      "neural_score": 0.7954224784130413,
+      "neural_score": 0.7954224322355429,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -393,7 +393,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.7904453966039285,
+      "neural_score": 0.7904453356339513,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -410,7 +410,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.786051499594923,
+      "neural_score": 0.7860515181663997,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -427,7 +427,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child follows me wherever I go"
       },
-      "neural_score": 0.7852413822135265,
+      "neural_score": 0.7852413795868133,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -444,7 +444,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about going to school"
       },
-      "neural_score": 0.7816783530303638,
+      "neural_score": 0.7816783851692302,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -461,7 +461,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.7814866551981107,
+      "neural_score": 0.7814866917076797,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -478,7 +478,7 @@
         "instrument": "CES_D English",
         "text": "I felt fearful."
       },
-      "neural_score": 0.7799394436285596,
+      "neural_score": 0.7799395131915897,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -495,7 +495,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child looks nervous"
       },
-      "neural_score": 0.7780769753382707,
+      "neural_score": 0.7780769569193321,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -512,7 +512,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child has nightmares about something bad happening to him/her"
       },
-      "neural_score": 0.7733513723519537,
+      "neural_score": 0.7733513549580553,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -529,7 +529,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets scared if he/she sleeps away from home"
       },
-      "neural_score": 0.7697194268280159,
+      "neural_score": 0.7697194014915095,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -546,7 +546,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": 0.7681184527138307,
+      "neural_score": 0.7681184795234453,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -564,7 +564,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she sweats a lot"
       },
-      "neural_score": 0.7646895056944679,
+      "neural_score": 0.7646895061671778,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -581,7 +581,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": 0.7624621090357583,
+      "neural_score": 0.7624620960159477,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -598,7 +598,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about how well I do things"
       },
-      "neural_score": 0.7621676235517316,
+      "neural_score": 0.7621676728334585,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -613,7 +613,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.7606365002105925,
+      "neural_score": 0.76063643979356,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -630,7 +630,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is a worrier"
       },
-      "neural_score": 0.760184922229935,
+      "neural_score": 0.7601849189118685,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -647,7 +647,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child has nightmares about something bad happening to him/her"
       },
-      "neural_score": 0.7575317344251039,
+      "neural_score": 0.7575316538404422,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -664,7 +664,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.7508469296825772,
+      "neural_score": 0.7508469257764592,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -681,7 +681,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like things are not real"
       },
-      "neural_score": 0.7398705676142269,
+      "neural_score": 0.7398706185228974,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -696,7 +696,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.7283942951098271,
+      "neural_score": 0.7283942980287014,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -713,7 +713,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child has nightmares about something bad happening to his/her parents"
       },
-      "neural_score": 0.7263870538678988,
+      "neural_score": 0.7263870245783238,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -730,7 +730,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.725927795932332,
+      "neural_score": 0.7259278076465493,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -747,7 +747,7 @@
         "instrument": "SCARED English (child)",
         "text": "When he/she gets frightened, he/she feels like things are not real"
       },
-      "neural_score": 0.7258177221930373,
+      "neural_score": 0.7258177000773857,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -764,7 +764,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child doesn\u2019t like to be with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.7238938667724953,
+      "neural_score": 0.7238940047102281,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -781,7 +781,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like passing out"
       },
-      "neural_score": 0.7221422545858102,
+      "neural_score": 0.7221422666484689,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -796,7 +796,7 @@
         "instrument": "SCARED English (child)",
         "text": "It is hard for my child to talk with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.715374200164648,
+      "neural_score": 0.7153741659498498,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -813,7 +813,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling reasonably happy, all things considered"
       },
-      "neural_score": 0.7108607465995783,
+      "neural_score": 0.7108607879477716,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -830,7 +830,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I look nervous"
       },
-      "neural_score": 0.7093865801020709,
+      "neural_score": 0.7093865566187219,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -845,7 +845,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am going crazy"
       },
-      "neural_score": 0.7072023780752825,
+      "neural_score": 0.7072024544731964,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -860,7 +860,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about things that have already happened"
       },
-      "neural_score": 0.7024883653341069,
+      "neural_score": 0.7024884354489181,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -875,7 +875,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.7006785014869744,
+      "neural_score": 0.7006785139828285,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -892,7 +892,7 @@
         "instrument": "CES_D English",
         "text": "My sleep was restless."
       },
-      "neural_score": 0.6970096459000864,
+      "neural_score": 0.6970096445238668,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -909,7 +909,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am choking"
       },
-      "neural_score": 0.6951765623216589,
+      "neural_score": 0.695176606400866,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -924,7 +924,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am choking"
       },
-      "neural_score": 0.6946162877066466,
+      "neural_score": 0.694616334314915,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -941,7 +941,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous with people I don\u2019t know well"
       },
-      "neural_score": 0.6923092139940944,
+      "neural_score": 0.6923092250481503,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -956,7 +956,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.6913038516473067,
+      "neural_score": 0.6913039429521755,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -973,7 +973,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": 0.6908619044495486,
+      "neural_score": 0.6908619243964647,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -990,7 +990,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like things are not real"
       },
-      "neural_score": 0.6883869201575127,
+      "neural_score": 0.6883870490055558,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1007,7 +1007,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is shy"
       },
-      "neural_score": 0.6873828592067366,
+      "neural_score": 0.6873829037285546,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1024,7 +1024,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like throwing up"
       },
-      "neural_score": 0.6869371066998888,
+      "neural_score": 0.68693721601978,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1039,7 +1039,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am going crazy"
       },
-      "neural_score": 0.6848954672552049,
+      "neural_score": 0.6848955570051636,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1056,7 +1056,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like passing out"
       },
-      "neural_score": 0.6844016864704096,
+      "neural_score": 0.684401756832715,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1073,7 +1073,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.6836530258031532,
+      "neural_score": 0.683653102817012,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1090,7 +1090,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I feel frightened, it is hard for me to breathe"
       },
-      "neural_score": 0.6830274332178996,
+      "neural_score": 0.6830274287852905,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1105,7 +1105,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about how well he/she does things"
       },
-      "neural_score": 0.6779750209929594,
+      "neural_score": 0.6779751153192121,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1122,7 +1122,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am nervous"
       },
-      "neural_score": 0.6758907540367365,
+      "neural_score": 0.6758907445868628,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1137,7 +1137,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things working out for him/her"
       },
-      "neural_score": 0.6738341663200197,
+      "neural_score": 0.6738341894949481,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1154,7 +1154,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.672931242102108,
+      "neural_score": 0.6729312517487546,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1171,7 +1171,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": -0.6712554898473069,
+      "neural_score": -0.6712554281639765,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -1188,7 +1188,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.6658369955719867,
+      "neural_score": 0.6658370270747337,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1205,7 +1205,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been able to face up to your problems?"
       },
-      "neural_score": 0.6658254386616985,
+      "neural_score": 0.6658253984577811,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -1222,7 +1222,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.6643776298448605,
+      "neural_score": 0.6643776573754185,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1237,7 +1237,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.6634144989006016,
+      "neural_score": 0.6634144701184583,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1254,7 +1254,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling unhappy and depressed?"
       },
-      "neural_score": 0.6609779761978831,
+      "neural_score": 0.6609779875920695,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -1271,7 +1271,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.6573577705159738,
+      "neural_score": 0.6573578145244227,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1288,7 +1288,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about other people liking him/her"
       },
-      "neural_score": 0.6548533401414529,
+      "neural_score": 0.6548533879892644,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1305,7 +1305,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": 0.6527251247352808,
+      "neural_score": 0.6527251842081477,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -1323,7 +1323,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child has nightmares about something bad happening to his/her parents"
       },
-      "neural_score": 0.6475963265962492,
+      "neural_score": 0.6475962811772001,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1340,7 +1340,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like throwing up"
       },
-      "neural_score": 0.6464608488683469,
+      "neural_score": 0.646460932040497,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1357,7 +1357,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty keeping your attention when you are doing boring or repetitive work?"
       },
-      "neural_score": -0.6449373577884627,
+      "neural_score": -0.6449373221692044,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -1375,7 +1375,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I feel frightened, it is hard for me to breathe"
       },
-      "neural_score": 0.6420370562915482,
+      "neural_score": 0.6420370709149782,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1392,7 +1392,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": 0.6416912550833286,
+      "neural_score": 0.6416913080523426,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1409,7 +1409,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.6362955549125047,
+      "neural_score": 0.6362955756218039,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1424,7 +1424,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about sleeping alone"
       },
-      "neural_score": 0.6355541967013097,
+      "neural_score": 0.6355542238310643,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1441,7 +1441,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": 0.6335444149356901,
+      "neural_score": 0.6335444068492042,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1458,7 +1458,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.6332676643098969,
+      "neural_score": 0.6332678874262913,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -1475,7 +1475,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you misplace or have difficulty finding things at home or at work?"
       },
-      "neural_score": 0.6307323179536473,
+      "neural_score": 0.6307323686830105,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -1492,7 +1492,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.630347225877316,
+      "neural_score": 0.6303472426711819,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1509,7 +1509,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like throwing up"
       },
-      "neural_score": 0.6296417178311973,
+      "neural_score": 0.6296417736918454,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1524,7 +1524,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.6279559281185318,
+      "neural_score": 0.6279558951252475,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1541,7 +1541,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I feel frightened, it is hard for me to breathe"
       },
-      "neural_score": 0.6265778603693221,
+      "neural_score": 0.6265778193486577,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1556,7 +1556,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am choking"
       },
-      "neural_score": 0.6265432889546131,
+      "neural_score": 0.6265432956201483,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1571,7 +1571,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you felt very angry a lot of the time? How about often acted in an angry or sarcastic manner?"
       },
-      "neural_score": 0.6264555496717832,
+      "neural_score": 0.6264555689241478,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -1589,7 +1589,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.6262846068068916,
+      "neural_score": 0.6262846851100174,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -1606,7 +1606,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I worry too much"
       },
-      "neural_score": -0.6260442182306438,
+      "neural_score": -0.6260443100212181,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1621,7 +1621,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like passing out"
       },
-      "neural_score": 0.6245581292159951,
+      "neural_score": 0.6245580869024345,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1636,7 +1636,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel dizzy"
       },
-      "neural_score": 0.6231073790973858,
+      "neural_score": 0.6231073123998314,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1651,7 +1651,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": 0.620201076048518,
+      "neural_score": 0.6202010768471456,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -1669,7 +1669,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous when I am with other children or adults and I have to do something while they watch me (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.6196084161375229,
+      "neural_score": 0.6196083368637225,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1684,7 +1684,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get shaky"
       },
-      "neural_score": 0.6187873049189201,
+      "neural_score": 0.6187871329180844,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1699,7 +1699,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about what is going to happen in the future"
       },
-      "neural_score": 0.6184586240413981,
+      "neural_score": 0.6184585975220939,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1716,7 +1716,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about going to school"
       },
-      "neural_score": 0.6176724128220589,
+      "neural_score": 0.6176725038078102,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1733,7 +1733,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": 0.6169705189318648,
+      "neural_score": 0.616970482946447,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1750,7 +1750,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous when I am going to parties, dances, or any place where there will be people that I don\u2019t know well"
       },
-      "neural_score": 0.616241560739515,
+      "neural_score": 0.6162415225631811,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1765,7 +1765,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you often been distrustful of other people?"
       },
-      "neural_score": 0.6146747774832534,
+      "neural_score": 0.614674834543161,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch"
@@ -1782,7 +1782,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about being as good as other kids"
       },
-      "neural_score": 0.6144921680912692,
+      "neural_score": 0.6144920693148053,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1797,7 +1797,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling unhappy and depressed?"
       },
-      "neural_score": 0.6143187334626248,
+      "neural_score": 0.6143187587854966,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -1814,7 +1814,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I miss having people around me"
       },
-      "neural_score": 0.612737332102659,
+      "neural_score": 0.6127373886763403,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1831,7 +1831,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about how well he/she does things"
       },
-      "neural_score": 0.6115643103558032,
+      "neural_score": 0.6115642113700325,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1848,7 +1848,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.611422790764896,
+      "neural_score": 0.6114227265109007,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1865,7 +1865,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about things working out for me"
       },
-      "neural_score": 0.6113036895571433,
+      "neural_score": 0.611303581861189,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1880,7 +1880,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.6096421115455847,
+      "neural_score": 0.6096421530349876,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1897,7 +1897,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels shy with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.6095276192995241,
+      "neural_score": 0.6095276209811593,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1914,7 +1914,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you made desperate efforts to avoid feeling abandoned or being abandoned (e.g., repeatedly called someone to reassure yourself that he or she still cared, begged them not to leave you, clung to them physically)? "
       },
-      "neural_score": 0.6077251687438284,
+      "neural_score": 0.6077250529999864,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -1932,7 +1932,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.6076562584758877,
+      "neural_score": 0.607656362470053,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -1949,7 +1949,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about other people liking him/her"
       },
-      "neural_score": 0.6069442319961931,
+      "neural_score": 0.6069443030507963,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1966,7 +1966,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about how well I do things"
       },
-      "neural_score": 0.605133559524413,
+      "neural_score": 0.6051337334763497,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -1981,7 +1981,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels shy with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.604372056061485,
+      "neural_score": 0.6043721312553719,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -1998,7 +1998,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I sweat a lot"
       },
-      "neural_score": 0.604338529225823,
+      "neural_score": 0.6043386433006166,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2015,7 +2015,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries that something bad might happen to his/her parents"
       },
-      "neural_score": 0.6038354839849144,
+      "neural_score": 0.6038354801427172,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2032,7 +2032,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": 0.603751941912057,
+      "neural_score": 0.6037520495367972,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2049,7 +2049,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.6032333524183408,
+      "neural_score": -0.6032333999991045,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -2067,7 +2067,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous with people I don\u2019t know well"
       },
-      "neural_score": 0.6031317763530464,
+      "neural_score": 0.6031317575333542,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2082,7 +2082,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?"
       },
-      "neural_score": 0.5998456530044192,
+      "neural_score": 0.5998456460680458,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -2099,7 +2099,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid to be alone in the house"
       },
-      "neural_score": 0.5991312680026968,
+      "neural_score": 0.5991312149630145,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2116,7 +2116,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": 0.5987252567914733,
+      "neural_score": 0.5987252191933128,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch"
@@ -2133,7 +2133,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": 0.5985820512522654,
+      "neural_score": 0.5985821466291349,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2150,7 +2150,7 @@
         "instrument": "CES_D English",
         "text": "I felt fearful."
       },
-      "neural_score": 0.5982457652288107,
+      "neural_score": 0.5982459118411074,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2167,7 +2167,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt constantly under strain?"
       },
-      "neural_score": 0.5978945380799472,
+      "neural_score": 0.5978947790587303,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2184,7 +2184,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?"
       },
-      "neural_score": -0.5974868538599692,
+      "neural_score": -0.5974868556297342,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -2202,7 +2202,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5973366304739745,
+      "neural_score": 0.5973367000094106,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2219,7 +2219,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5962165677231851,
+      "neural_score": 0.5962165906833865,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2236,7 +2236,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?"
       },
-      "neural_score": -0.5959249477646956,
+      "neural_score": -0.5959249996730337,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -2253,7 +2253,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about sleeping alone"
       },
-      "neural_score": 0.5957449555609808,
+      "neural_score": 0.5957450602961996,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2268,7 +2268,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": 0.595536209278532,
+      "neural_score": 0.5955362705349445,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -2285,7 +2285,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, my heart beats fast"
       },
-      "neural_score": 0.5945837432472983,
+      "neural_score": 0.5945838910106768,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2300,7 +2300,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling reasonably happy, all things considered"
       },
-      "neural_score": 0.5944074858109797,
+      "neural_score": 0.5944075708514527,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2317,7 +2317,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child looks nervous"
       },
-      "neural_score": 0.5940566227102047,
+      "neural_score": 0.594056627700817,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2334,7 +2334,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I sweat a lot"
       },
-      "neural_score": 0.5935529244532222,
+      "neural_score": 0.5935529644338488,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2349,7 +2349,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5933202395903037,
+      "neural_score": 0.5933202750164956,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2366,7 +2366,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get shaky"
       },
-      "neural_score": 0.5918993318301768,
+      "neural_score": 0.5918993443690749,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2381,7 +2381,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.5918019601792095,
+      "neural_score": 0.5918020189359117,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2398,7 +2398,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you often felt that you had no idea of who you are or that you have no identity?"
       },
-      "neural_score": -0.5915931055167853,
+      "neural_score": -0.5915930090290076,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -2416,7 +2416,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.5911065179166853,
+      "neural_score": 0.5911065667086997,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2433,7 +2433,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been able to concentrate on what you\u2019re doing? "
       },
-      "neural_score": -0.5910765997863664,
+      "neural_score": -0.5910766068595154,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2450,7 +2450,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.5910649523307717,
+      "neural_score": 0.5910649816704173,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2467,7 +2467,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5910645062597287,
+      "neural_score": 0.5910644900497708,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2484,7 +2484,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.590414212712862,
+      "neural_score": -0.5904142315322821,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -2502,7 +2502,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I look nervous"
       },
-      "neural_score": 0.5900693570458828,
+      "neural_score": 0.5900693572674361,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2519,7 +2519,7 @@
         "instrument": "CES_D English",
         "text": "I felt depressed."
       },
-      "neural_score": 0.5898735467249543,
+      "neural_score": 0.5898735713236918,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2536,7 +2536,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is with other children or adults and he/she has to do something while they watch him/her (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.5896121760045133,
+      "neural_score": 0.5896121921278689,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2553,7 +2553,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been thinking of yourself as a worthless person?"
       },
-      "neural_score": 0.58937335334282,
+      "neural_score": 0.5893733971983777,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2570,7 +2570,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am nervous"
       },
-      "neural_score": 0.588711416615644,
+      "neural_score": 0.588711448758766,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2587,7 +2587,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5880978277503499,
+      "neural_score": 0.5880978097593643,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2604,7 +2604,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am going crazy"
       },
-      "neural_score": 0.5878392711687678,
+      "neural_score": 0.5878392585442572,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2619,7 +2619,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.586912675686758,
+      "neural_score": 0.5869126764466192,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2636,7 +2636,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child looks nervous"
       },
-      "neural_score": 0.5862188965745305,
+      "neural_score": 0.5862188321402028,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2653,7 +2653,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about what is going to happen in the future"
       },
-      "neural_score": 0.5846365500079735,
+      "neural_score": 0.5846367278048893,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2668,7 +2668,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about other people liking me"
       },
-      "neural_score": 0.5846359643294762,
+      "neural_score": 0.584635953124227,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2683,7 +2683,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about what is going to happen in the future"
       },
-      "neural_score": 0.5841525901418628,
+      "neural_score": 0.5841525994311383,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2700,7 +2700,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": 0.5838388681708809,
+      "neural_score": 0.5838388415398246,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch"
@@ -2717,7 +2717,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I look nervous"
       },
-      "neural_score": 0.5837679469369844,
+      "neural_score": 0.5837679105651398,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2732,7 +2732,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty concentrating on what people say to you, even when they are speaking to you directly?"
       },
-      "neural_score": 0.5835000583669283,
+      "neural_score": 0.5835000469191317,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -2749,7 +2749,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5823365590873553,
+      "neural_score": 0.5823367119306373,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2764,7 +2764,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?"
       },
-      "neural_score": -0.5817652371501969,
+      "neural_score": -0.5817652303771355,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -2782,7 +2782,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about being as good as other kids"
       },
-      "neural_score": 0.5816949407496799,
+      "neural_score": 0.5816950520909957,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2799,7 +2799,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you frequently felt unreal or as if things around you were unreal?"
       },
-      "neural_score": 0.5811452077376972,
+      "neural_score": 0.5811451017729078,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -2817,7 +2817,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt constantly under strain?"
       },
-      "neural_score": 0.580508913974395,
+      "neural_score": 0.5805089603247647,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2834,7 +2834,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, my heart beats fast"
       },
-      "neural_score": 0.5802628103671668,
+      "neural_score": 0.5802630392075451,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2851,7 +2851,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling reasonably happy, all things considered"
       },
-      "neural_score": -0.5794766938799543,
+      "neural_score": -0.5794766729984379,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -2868,7 +2868,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries that something bad might happen to his/her parents"
       },
-      "neural_score": 0.5794585941230077,
+      "neural_score": 0.5794586868574048,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2885,7 +2885,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about things that have already happened"
       },
-      "neural_score": -0.5794119603618162,
+      "neural_score": -0.5794121234821401,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2900,7 +2900,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel shy with people I don\u2019t know well"
       },
-      "neural_score": 0.5790524148341195,
+      "neural_score": 0.5790523950038415,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2917,7 +2917,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5788344453656108,
+      "neural_score": 0.5788344544190185,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -2934,7 +2934,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty getting things in order when you have to do a task that requires organization?"
       },
-      "neural_score": 0.5774806054422411,
+      "neural_score": 0.5774805841915662,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -2951,7 +2951,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get really frightened for no reason at all"
       },
-      "neural_score": 0.5774362668553165,
+      "neural_score": 0.5774363694172797,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -2968,7 +2968,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous with people I don\u2019t know well"
       },
-      "neural_score": 0.5771439258414126,
+      "neural_score": 0.5771439030412616,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -2983,7 +2983,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5764685414973666,
+      "neural_score": 0.5764685606123046,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3000,7 +3000,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5763403334545728,
+      "neural_score": 0.5763403863044673,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3017,7 +3017,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": -0.5762567068432064,
+      "neural_score": -0.5762568347353364,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -3034,7 +3034,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5761382646008825,
+      "neural_score": 0.5761382692264847,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3051,7 +3051,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5754700760803398,
+      "neural_score": 0.5754700161687503,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -3069,7 +3069,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel dizzy"
       },
-      "neural_score": 0.57443389578796,
+      "neural_score": 0.5744339005843866,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3084,7 +3084,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like things are not real"
       },
-      "neural_score": 0.5744231721829779,
+      "neural_score": 0.5744231734143689,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3099,7 +3099,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you find yourself talking too much when you are in social situations?"
       },
-      "neural_score": -0.5744121435063794,
+      "neural_score": -0.5744122620267418,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -3116,7 +3116,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child looks nervous"
       },
-      "neural_score": 0.5734039173221193,
+      "neural_score": 0.5734038863751407,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3133,7 +3133,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.5716884110557787,
+      "neural_score": 0.5716884676812488,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -3150,7 +3150,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I often feel rejected"
       },
-      "neural_score": 0.5715360555917949,
+      "neural_score": 0.5715360891909324,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -3167,7 +3167,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is scared to go to school"
       },
-      "neural_score": 0.5704417627215158,
+      "neural_score": 0.5704418363016249,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3184,7 +3184,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets scared if he/she sleeps away from home"
       },
-      "neural_score": 0.570413842225855,
+      "neural_score": 0.5704138183090242,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3201,7 +3201,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you made desperate efforts to avoid feeling abandoned or being abandoned (e.g., repeatedly called someone to reassure yourself that he or she still cared, begged them not to leave you, clung to them physically)? "
       },
-      "neural_score": 0.5699639081024462,
+      "neural_score": 0.5699638347533142,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -3219,7 +3219,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5698104154090465,
+      "neural_score": 0.5698104328910015,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3236,7 +3236,7 @@
         "instrument": "SCARED English (child)",
         "text": "When he/she gets frightened, he/she feels like things are not real"
       },
-      "neural_score": 0.5696361593138022,
+      "neural_score": 0.5696361531489749,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3253,7 +3253,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": 0.5678120035895887,
+      "neural_score": 0.5678120714468581,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -3270,7 +3270,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5674125245889313,
+      "neural_score": 0.5674125716871843,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3287,7 +3287,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is with other children or adults and he/she has to do something while they watch him/her (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.567262333948476,
+      "neural_score": 0.5672624770216346,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3304,7 +3304,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about what is going to happen in the future"
       },
-      "neural_score": 0.5670392524019043,
+      "neural_score": 0.5670392400664466,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -3321,7 +3321,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about going to school"
       },
-      "neural_score": 0.5668775119932047,
+      "neural_score": 0.5668775864912623,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3338,7 +3338,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I don\u2019t like to be with people I don\u2019t know well"
       },
-      "neural_score": 0.5659358627562368,
+      "neural_score": 0.565935818188461,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -3355,7 +3355,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": 0.5658487080397859,
+      "neural_score": 0.5658487315076541,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -3373,7 +3373,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5658061760985738,
+      "neural_score": 0.5658062982164369,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3390,7 +3390,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you often felt that you had no idea of who you are or that you have no identity?"
       },
-      "neural_score": -0.5657784572913492,
+      "neural_score": -0.5657784963681703,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -3408,7 +3408,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5655660227644778,
+      "neural_score": 0.5655662305743302,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3423,7 +3423,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been thinking of yourself as a worthless person?"
       },
-      "neural_score": 0.5652560963601878,
+      "neural_score": 0.5652561575616424,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -3440,7 +3440,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.5651015319231574,
+      "neural_score": 0.565101537082465,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3457,7 +3457,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5650230171688706,
+      "neural_score": 0.5650229920877587,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3474,7 +3474,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child doesn\u2019t like to be with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5646636167089714,
+      "neural_score": 0.5646637058568926,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3491,7 +3491,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5645334510445975,
+      "neural_score": 0.5645334003760937,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -3509,7 +3509,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.5641798341002675,
+      "neural_score": 0.5641799491632673,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -3526,7 +3526,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5639182065412154,
+      "neural_score": 0.5639182842172655,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3543,7 +3543,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5638861027385849,
+      "neural_score": 0.5638861585523857,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3560,7 +3560,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.5638482210791816,
+      "neural_score": 0.5638482517144007,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3577,7 +3577,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5634773130564226,
+      "neural_score": 0.5634773130150748,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3594,7 +3594,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "There is always someone I can talk to about my day-to-day problems"
       },
-      "neural_score": -0.5633298284887458,
+      "neural_score": -0.563329854617096,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -3612,7 +3612,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you find yourself talking too much when you are in social situations?"
       },
-      "neural_score": 0.5626889176805087,
+      "neural_score": 0.5626889989752337,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -3629,7 +3629,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is with other children or adults and he/she has to do something while they watch him/her (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.5626560321916139,
+      "neural_score": 0.5626561395020074,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3646,7 +3646,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you frequently felt unreal or as if things around you were unreal?"
       },
-      "neural_score": 0.5623052766401703,
+      "neural_score": 0.5623053508913463,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -3664,7 +3664,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5622597242727579,
+      "neural_score": 0.5622597341409944,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3681,7 +3681,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5620651014295193,
+      "neural_score": 0.5620650962058013,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3698,7 +3698,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5616378460287608,
+      "neural_score": 0.5616378643753125,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3715,7 +3715,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I find my circle of friends and acquaintances too limited"
       },
-      "neural_score": 0.5601807855275931,
+      "neural_score": 0.5601808292434592,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -3733,7 +3733,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5597901827488497,
+      "neural_score": 0.5597902559906351,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3750,7 +3750,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5593694712705949,
+      "neural_score": 0.5593695105242666,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3767,7 +3767,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like throwing up"
       },
-      "neural_score": 0.5591573007551496,
+      "neural_score": 0.5591573207758903,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3782,7 +3782,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous when I am with other children or adults and I have to do something while they watch me (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.5590620275821557,
+      "neural_score": 0.5590619267910826,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3797,7 +3797,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5590293090323823,
+      "neural_score": 0.559029333668745,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3814,7 +3814,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am nervous"
       },
-      "neural_score": 0.5587883821608333,
+      "neural_score": 0.5587883334398744,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3829,7 +3829,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5571725376861071,
+      "neural_score": 0.5571725701862366,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3846,7 +3846,7 @@
         "instrument": "CES_D English",
         "text": "I felt depressed."
       },
-      "neural_score": 0.5568230457891893,
+      "neural_score": 0.5568230859897995,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -3863,7 +3863,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I find my circle of friends and acquaintances too limited"
       },
-      "neural_score": 0.5566173409260868,
+      "neural_score": 0.5566172853701102,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -3881,7 +3881,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?"
       },
-      "neural_score": -0.5556222599889483,
+      "neural_score": -0.555622219045715,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -3899,7 +3899,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5549747141336924,
+      "neural_score": 0.5549746994013977,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3916,7 +3916,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.5549261207152553,
+      "neural_score": 0.5549261910133152,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -3933,7 +3933,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5544084345018923,
+      "neural_score": 0.5544084401334628,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3950,7 +3950,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets scared if he/she sleeps away from home"
       },
-      "neural_score": 0.5541548762815122,
+      "neural_score": 0.554154907225358,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3967,7 +3967,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about sleeping alone"
       },
-      "neural_score": 0.5539254371592577,
+      "neural_score": 0.5539254126966474,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -3984,7 +3984,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about going to school"
       },
-      "neural_score": 0.5527179569985351,
+      "neural_score": 0.5527180300385042,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -3999,7 +3999,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get really frightened for no reason at all"
       },
-      "neural_score": 0.5526723448293469,
+      "neural_score": 0.5526723506699124,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4014,7 +4014,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid to be alone in the house"
       },
-      "neural_score": 0.5526618334883823,
+      "neural_score": 0.5526617836386066,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4031,7 +4031,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child doesn\u2019t like to be with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5517807147818106,
+      "neural_score": 0.5517808115154732,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4048,7 +4048,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.5513398642047351,
+      "neural_score": 0.5513398946588135,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4065,7 +4065,7 @@
         "instrument": "CES_D English",
         "text": "I felt sad."
       },
-      "neural_score": 0.5511920893406933,
+      "neural_score": 0.5511922062115735,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4082,7 +4082,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5498071892640195,
+      "neural_score": 0.5498071381409766,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4099,7 +4099,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is scared to go to school"
       },
-      "neural_score": 0.549667422997169,
+      "neural_score": 0.5496674903911607,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4116,7 +4116,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5495876397936243,
+      "neural_score": 0.5495876485000313,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4133,7 +4133,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.5495406705308409,
+      "neural_score": 0.5495407108064987,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4150,7 +4150,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.5494536448642713,
+      "neural_score": 0.5494536640927843,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4167,7 +4167,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5492987757965792,
+      "neural_score": 0.5492988302776765,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4184,7 +4184,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5487794505642147,
+      "neural_score": 0.548779455119552,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4201,7 +4201,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I have nightmares about something bad happening to me"
       },
-      "neural_score": 0.548683221146355,
+      "neural_score": 0.548683324921259,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4216,7 +4216,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you fidget or squirm with your hands or feet when you have to sit down for a long time?"
       },
-      "neural_score": -0.5483216471062479,
+      "neural_score": -0.5483216266173685,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -4233,7 +4233,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets really frightened for no reason at all"
       },
-      "neural_score": 0.5483102993346107,
+      "neural_score": 0.5483102824226774,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4250,7 +4250,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get shaky"
       },
-      "neural_score": 0.5469595259065358,
+      "neural_score": 0.5469593770184784,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4267,7 +4267,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous when I am with other children or adults and I have to do something while they watch me (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.5468585501469362,
+      "neural_score": 0.5468583340733276,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4282,7 +4282,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she sweats a lot"
       },
-      "neural_score": 0.5467491378498647,
+      "neural_score": 0.5467492826739699,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4299,7 +4299,7 @@
         "instrument": "SCARED English (child)",
         "text": "He/she gets shaky"
       },
-      "neural_score": 0.5467381650489149,
+      "neural_score": 0.5467380576332492,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4316,7 +4316,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.545570349738707,
+      "neural_score": 0.5455703939456689,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4333,7 +4333,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I sweat a lot"
       },
-      "neural_score": 0.5452019666353717,
+      "neural_score": 0.5452019690320554,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4348,7 +4348,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": 0.5439003020984736,
+      "neural_score": 0.5439003901557928,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -4366,7 +4366,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child doesn\u2019t like to be with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5437147159611555,
+      "neural_score": 0.5437147295119265,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4383,7 +4383,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get scared if I sleep away from home"
       },
-      "neural_score": 0.5435641058291723,
+      "neural_score": 0.5435641088248689,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4398,7 +4398,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I miss having a really close friend"
       },
-      "neural_score": 0.5434604404617148,
+      "neural_score": 0.543460447603101,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4415,7 +4415,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I look nervous"
       },
-      "neural_score": 0.5428110017498562,
+      "neural_score": 0.5428109638432776,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4430,7 +4430,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.542207480115097,
+      "neural_score": 0.5422074965737647,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4447,7 +4447,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about how well he/she does things"
       },
-      "neural_score": 0.5419010135102575,
+      "neural_score": 0.5419011136328906,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4464,7 +4464,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about how well he/she does things"
       },
-      "neural_score": 0.5418544499686613,
+      "neural_score": 0.5418544055991089,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4481,7 +4481,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt constantly under strain?"
       },
-      "neural_score": 0.5413287865070273,
+      "neural_score": 0.54132892977552,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -4498,7 +4498,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.5412150662176073,
+      "neural_score": 0.5412150239100733,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4515,7 +4515,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": 0.5411712986629693,
+      "neural_score": 0.5411712193935101,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -4532,7 +4532,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5410173487957023,
+      "neural_score": 0.5410173272522898,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4549,7 +4549,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": 0.540798014445012,
+      "neural_score": 0.5407980493669364,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4566,7 +4566,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous with people I don\u2019t know well"
       },
-      "neural_score": 0.5407127875733087,
+      "neural_score": 0.54071280898351,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4583,7 +4583,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5405545756817621,
+      "neural_score": 0.5405546030044054,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4600,7 +4600,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child looks nervous"
       },
-      "neural_score": 0.5405186834176299,
+      "neural_score": 0.5405186787688426,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4617,7 +4617,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about things that have already happened"
       },
-      "neural_score": 0.5404096594226035,
+      "neural_score": 0.5404096441322199,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4632,7 +4632,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5403831045053812,
+      "neural_score": 0.5403831437498776,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4649,7 +4649,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you made desperate efforts to avoid feeling abandoned or being abandoned (e.g., repeatedly called someone to reassure yourself that he or she still cared, begged them not to leave you, clung to them physically)? "
       },
-      "neural_score": 0.5397335413535752,
+      "neural_score": 0.5397336073921826,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -4667,7 +4667,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.5393928506939558,
+      "neural_score": 0.5393928179791427,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4684,7 +4684,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5393352458967303,
+      "neural_score": 0.5393353118843827,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4701,7 +4701,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I get shaky"
       },
-      "neural_score": 0.5391039019802895,
+      "neural_score": 0.5391038722474968,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4716,7 +4716,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about being as good as other kids"
       },
-      "neural_score": -0.5387049882387827,
+      "neural_score": -0.5387048623638815,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4733,7 +4733,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about sleeping alone"
       },
-      "neural_score": 0.538524386825263,
+      "neural_score": 0.5385244564437334,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4748,7 +4748,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like passing out"
       },
-      "neural_score": 0.5383209179140706,
+      "neural_score": 0.5383208310845092,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4765,7 +4765,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child doesn\u2019t like to be with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5382306586254533,
+      "neural_score": 0.5382308134457646,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4782,7 +4782,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.5380973251731701,
+      "neural_score": -0.5380973440870588,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -4800,7 +4800,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.5380533916280227,
+      "neural_score": 0.5380533696182116,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4817,7 +4817,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5379394441082223,
+      "neural_score": 0.5379394879142257,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4834,7 +4834,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you often been distrustful of other people?"
       },
-      "neural_score": 0.5375380308705153,
+      "neural_score": 0.5375380173926064,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -4852,7 +4852,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.5371653431486996,
+      "neural_score": 0.5371652905261229,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4869,7 +4869,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5371442080566435,
+      "neural_score": 0.5371443105854561,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4886,7 +4886,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5371293712443957,
+      "neural_score": 0.537129385627524,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4903,7 +4903,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5367984884218792,
+      "neural_score": 0.5367984329721533,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4920,7 +4920,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": -0.5367968902692453,
+      "neural_score": -0.5367967859746454,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -4937,7 +4937,7 @@
         "instrument": "SCARED English (adult)",
         "text": "People tell me that I worry too much"
       },
-      "neural_score": 0.5367009726065692,
+      "neural_score": 0.5367010224258554,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -4954,7 +4954,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5365533487421673,
+      "neural_score": 0.536553320215309,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -4971,7 +4971,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, my heart beats fast"
       },
-      "neural_score": 0.5364890740519851,
+      "neural_score": 0.5364891384289115,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -4986,7 +4986,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she sweats a lot"
       },
-      "neural_score": 0.5357319820355962,
+      "neural_score": 0.5357320726571118,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5003,7 +5003,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I have nightmares about something bad happening to me"
       },
-      "neural_score": 0.5356230432343432,
+      "neural_score": 0.5356230401070566,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -5020,7 +5020,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things working out for him/her"
       },
-      "neural_score": 0.5355125432497472,
+      "neural_score": 0.5355125276978313,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5037,7 +5037,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": 0.5353649052335978,
+      "neural_score": 0.5353647664919866,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5055,7 +5055,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5353098791005224,
+      "neural_score": 0.5353098639234798,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5072,7 +5072,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5351446616634101,
+      "neural_score": 0.5351446811910168,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5089,7 +5089,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty concentrating on what people say to you, even when they are speaking to you directly?"
       },
-      "neural_score": -0.5351337861979315,
+      "neural_score": -0.5351338196035549,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -5107,7 +5107,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you make careless mistakes when you have to work on a boring or difficult project?"
       },
-      "neural_score": 0.534996116262355,
+      "neural_score": 0.5349960435559976,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -5124,7 +5124,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5345905562541887,
+      "neural_score": 0.5345906374476351,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5141,7 +5141,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.534582999638054,
+      "neural_score": 0.5345831910442961,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5158,7 +5158,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5345788564731423,
+      "neural_score": 0.5345789094665117,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5175,7 +5175,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am going crazy"
       },
-      "neural_score": -0.5344570443178096,
+      "neural_score": -0.5344570967785454,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5190,7 +5190,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling reasonably happy, all things considered"
       },
-      "neural_score": 0.5344547606705394,
+      "neural_score": 0.534454812370846,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -5207,7 +5207,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.5344336103711107,
+      "neural_score": 0.5344336915340643,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5224,7 +5224,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": 0.5342462026756185,
+      "neural_score": 0.5342461897563319,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5241,7 +5241,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels shy with people he/she doesn\u2019t know well"
       },
-      "neural_score": -0.5330940337503116,
+      "neural_score": -0.5330940487071436,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5258,7 +5258,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child worries too much"
       },
-      "neural_score": -0.5328694528162461,
+      "neural_score": -0.5328694961650822,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5275,7 +5275,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I feel frightened, it is hard for me to breathe"
       },
-      "neural_score": 0.5327437353625067,
+      "neural_score": 0.5327436655099509,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -5292,7 +5292,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "When you have a task that requires a lot of thought, how often do you avoid or delay getting started?"
       },
-      "neural_score": 0.5326164602394414,
+      "neural_score": 0.5326164321489594,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -5310,7 +5310,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.5323993192656691,
+      "neural_score": -0.532399322317853,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5328,7 +5328,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5319614107068649,
+      "neural_score": 0.5319615066502478,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5345,7 +5345,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5316329343033145,
+      "neural_score": 0.5316329538439166,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5362,7 +5362,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5315285366934315,
+      "neural_score": 0.531528567903588,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -5380,7 +5380,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.5314795831573734,
+      "neural_score": -0.5314796356210422,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5398,7 +5398,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am nervous"
       },
-      "neural_score": 0.5313000938343101,
+      "neural_score": 0.5313001520799051,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5413,7 +5413,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about how well I do things"
       },
-      "neural_score": 0.5312367308066601,
+      "neural_score": 0.5312367203736822,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -5430,7 +5430,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5311780416099194,
+      "neural_score": 0.5311780151159332,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5447,7 +5447,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am a worrier"
       },
-      "neural_score": 0.5311130711858327,
+      "neural_score": 0.531113337798284,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5462,7 +5462,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am a worrier"
       },
-      "neural_score": 0.5309633380740622,
+      "neural_score": 0.5309635293874098,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5477,7 +5477,7 @@
         "instrument": "SCARED English (child)",
         "text": "People tell me that my child looks nervous"
       },
-      "neural_score": 0.530796260693571,
+      "neural_score": 0.5307962495391235,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5494,7 +5494,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she sweats a lot"
       },
-      "neural_score": 0.5304048742746205,
+      "neural_score": 0.5304049002024522,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5511,7 +5511,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.5300900091791906,
+      "neural_score": 0.5300900642540562,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -5528,7 +5528,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5300140406832469,
+      "neural_score": 0.530014052861453,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5545,7 +5545,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel overly active and compelled to do things, like you were driven by a motor?"
       },
-      "neural_score": 0.5300011754308404,
+      "neural_score": 0.5300010600941681,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5563,7 +5563,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": 0.5298682159748648,
+      "neural_score": 0.5298682488273219,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5580,7 +5580,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5298642348636066,
+      "neural_score": 0.5298642980662908,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5597,7 +5597,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel overly active and compelled to do things, like you were driven by a motor?"
       },
-      "neural_score": 0.5298614815584862,
+      "neural_score": 0.5298613391957251,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -5615,7 +5615,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.529536135550992,
+      "neural_score": 0.5295362445769397,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5632,7 +5632,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.528910367721577,
+      "neural_score": 0.5289103625912044,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5649,7 +5649,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": 0.5287385211598835,
+      "neural_score": 0.5287386582720334,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5667,7 +5667,7 @@
         "instrument": "SCARED English (child)",
         "text": "It is hard for my child to talk with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5285799070091303,
+      "neural_score": 0.5285798882477541,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5684,7 +5684,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about being as good as other kids"
       },
-      "neural_score": 0.5279121859851209,
+      "neural_score": 0.5279121926326725,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5701,7 +5701,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.5277427126762027,
+      "neural_score": 0.5277427497853634,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5718,7 +5718,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5276526942834939,
+      "neural_score": 0.5276526671656164,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5735,7 +5735,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.527551330310212,
+      "neural_score": 0.5275512764206202,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5752,7 +5752,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5268267993976429,
+      "neural_score": 0.5268268198258249,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5769,7 +5769,7 @@
         "instrument": "SCARED English (child)",
         "text": "When he/she gets frightened, he/she feels like things are not real"
       },
-      "neural_score": 0.5262386903670372,
+      "neural_score": 0.5262387314463801,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5786,7 +5786,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous when I am going to parties, dances, or any place where there will be people that I don\u2019t know well"
       },
-      "neural_score": 0.5261192043088367,
+      "neural_score": 0.5261191272602451,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5801,7 +5801,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5257462348733346,
+      "neural_score": 0.5257462056710488,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5818,7 +5818,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I feel nervous when I am going to parties, dances, or any place where there will be people that I don\u2019t know well"
       },
-      "neural_score": 0.5256628233531828,
+      "neural_score": 0.5256627989785738,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5833,7 +5833,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5253244063753411,
+      "neural_score": 0.525324497923795,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5850,7 +5850,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I have nightmares about something bad happening to me"
       },
-      "neural_score": 0.5253098449409499,
+      "neural_score": 0.5253098793664238,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -5867,7 +5867,7 @@
         "instrument": "SCARED English (child)",
         "text": "It is hard for my child to talk with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5250020492198525,
+      "neural_score": 0.5250020599319728,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5884,7 +5884,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I often feel rejected"
       },
-      "neural_score": 0.5249825538646047,
+      "neural_score": 0.5249824925701234,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -5902,7 +5902,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel dizzy"
       },
-      "neural_score": 0.5247055885238303,
+      "neural_score": 0.5247056087877757,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -5919,7 +5919,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.5246887914062566,
+      "neural_score": -0.5246887502375275,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5937,7 +5937,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you had at least two other problems with impulsivity (e.g., eating binges and spending sprees, drinking too much and verbal outbursts)?"
       },
-      "neural_score": -0.5246543718927947,
+      "neural_score": -0.5246541594731963,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -5955,7 +5955,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like passing out"
       },
-      "neural_score": 0.5240807793678811,
+      "neural_score": 0.5240808374904194,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -5970,7 +5970,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is with other children or adults and he/she has to do something while they watch him/her (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": 0.5233605644164421,
+      "neural_score": 0.523360669487331,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -5987,7 +5987,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels shy with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5230318067130078,
+      "neural_score": 0.5230318002430439,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6004,7 +6004,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt you couldn\u2019t overcome your difficulties?"
       },
-      "neural_score": 0.5228304922378788,
+      "neural_score": 0.52283054116321,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -6021,7 +6021,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she sweats a lot"
       },
-      "neural_score": 0.5226538638091024,
+      "neural_score": 0.5226538405130989,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6038,7 +6038,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5225896994965842,
+      "neural_score": 0.5225897296971522,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6055,7 +6055,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.5216239975384379,
+      "neural_score": 0.5216239856581832,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6072,7 +6072,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": -0.521159316309004,
+      "neural_score": -0.5211592499649393,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6090,7 +6090,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.520876530336073,
+      "neural_score": 0.5208765328159339,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6107,7 +6107,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often are you distracted by activity or noise around you?"
       },
-      "neural_score": -0.520755461263714,
+      "neural_score": -0.5207554442821782,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -6125,7 +6125,7 @@
         "instrument": "SCARED English (child)",
         "text": "It is hard for my child to talk with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5206920932072949,
+      "neural_score": 0.5206921015800197,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6142,7 +6142,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": -0.520685795854321,
+      "neural_score": -0.5206859415225015,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6159,7 +6159,7 @@
         "instrument": "CES_D English",
         "text": "I had trouble keeping my mind on what I was doing."
       },
-      "neural_score": 0.5203232576767245,
+      "neural_score": 0.5203231757758011,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6176,7 +6176,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am a worrier"
       },
-      "neural_score": 0.5200843672797,
+      "neural_score": 0.5200844956534,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6193,7 +6193,7 @@
         "instrument": "CES_D English",
         "text": "I felt fearful."
       },
-      "neural_score": 0.5190954671978714,
+      "neural_score": 0.5190956170514143,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6210,7 +6210,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child has nightmares about something bad happening to him/her"
       },
-      "neural_score": 0.5183624905661635,
+      "neural_score": 0.5183625514255186,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6227,7 +6227,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5182177620939908,
+      "neural_score": 0.5182177679157232,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6244,7 +6244,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I miss having people around me"
       },
-      "neural_score": 0.5181972895435872,
+      "neural_score": 0.518197283794726,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -6262,7 +6262,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": -0.5181165384664428,
+      "neural_score": -0.518116495023055,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -6279,7 +6279,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5179649815902722,
+      "neural_score": 0.517964979050451,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6296,7 +6296,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.517644889282624,
+      "neural_score": 0.5176448938126302,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6313,7 +6313,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you frequently felt unreal or as if things around you were unreal?"
       },
-      "neural_score": -0.5175245255221836,
+      "neural_score": -0.5175243947515964,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6331,7 +6331,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am going crazy"
       },
-      "neural_score": 0.5169355185835438,
+      "neural_score": 0.5169355816930491,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -6346,7 +6346,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5167270021564878,
+      "neural_score": 0.5167270593885126,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6363,7 +6363,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like throwing up"
       },
-      "neural_score": 0.5166871877689719,
+      "neural_score": 0.5166872019742738,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6380,7 +6380,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about sleeping alone"
       },
-      "neural_score": 0.5161662369609369,
+      "neural_score": 0.5161664071363895,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -6395,7 +6395,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like things are not real"
       },
-      "neural_score": 0.5151671849458395,
+      "neural_score": 0.5151672154153071,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6412,7 +6412,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.5144015771115779,
+      "neural_score": -0.5144015293388318,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6430,7 +6430,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child feels frightened, it is hard for him/her to breathe"
       },
-      "neural_score": 0.5142121281922217,
+      "neural_score": 0.5142121428503523,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6447,7 +6447,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you made desperate efforts to avoid feeling abandoned or being abandoned (e.g., repeatedly called someone to reassure yourself that he or she still cared, begged them not to leave you, clung to them physically)? "
       },
-      "neural_score": -0.5141039328127109,
+      "neural_score": -0.5141039069203723,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6465,7 +6465,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.513869180598776,
+      "neural_score": 0.5138691623160317,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6482,7 +6482,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5138233477154671,
+      "neural_score": 0.5138233565784057,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6499,7 +6499,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.513516682055311,
+      "neural_score": 0.513516723187102,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6516,7 +6516,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you chronically felt empty?"
       },
-      "neural_score": -0.513340949678717,
+      "neural_score": -0.5133409417902692,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6534,7 +6534,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt you couldn\u2019t overcome your difficulties?"
       },
-      "neural_score": 0.5129209997578283,
+      "neural_score": 0.5129210895954399,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -6551,7 +6551,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt capable of making decisions about things?"
       },
-      "neural_score": 0.5128244924894034,
+      "neural_score": 0.512824443634914,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -6568,7 +6568,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5127598971073375,
+      "neural_score": 0.5127599350868088,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6585,7 +6585,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is choking"
       },
-      "neural_score": 0.5123609917762348,
+      "neural_score": 0.5123610858503488,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6602,7 +6602,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is a worrier"
       },
-      "neural_score": 0.5122932169220491,
+      "neural_score": 0.5122933991627684,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6619,7 +6619,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I feel frightened, it is hard for me to breathe"
       },
-      "neural_score": 0.5117621994848748,
+      "neural_score": 0.5117622353993605,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -6634,7 +6634,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "There are plenty of people I can lean on when I have problems"
       },
-      "neural_score": -0.5117353899522638,
+      "neural_score": -0.5117353511076994,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -6652,7 +6652,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I find my circle of friends and acquaintances too limited"
       },
-      "neural_score": 0.5114313924529807,
+      "neural_score": 0.511431421938743,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -6670,7 +6670,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you misplace or have difficulty finding things at home or at work?"
       },
-      "neural_score": 0.5111466443788547,
+      "neural_score": 0.5111466210366601,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6688,7 +6688,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.5108486566156801,
+      "neural_score": 0.5108487020984789,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6705,7 +6705,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels shy with people he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5105143580534338,
+      "neural_score": 0.5105142884261112,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6722,7 +6722,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5102458430432074,
+      "neural_score": 0.5102459200052464,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6739,7 +6739,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about other people liking him/her"
       },
-      "neural_score": 0.5098683661715167,
+      "neural_score": 0.5098684492817426,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6756,7 +6756,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5095396930655134,
+      "neural_score": 0.5095396429793146,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -6774,7 +6774,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.5095387979536363,
+      "neural_score": 0.5095388044286984,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -6791,7 +6791,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.5094794830043121,
+      "neural_score": 0.5094794938786447,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6808,7 +6808,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels dizzy"
       },
-      "neural_score": 0.5087496214441528,
+      "neural_score": 0.5087496826105344,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6825,7 +6825,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am afraid to be alone in the house"
       },
-      "neural_score": 0.5087472695380991,
+      "neural_score": 0.5087472505771722,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -6840,7 +6840,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel overly active and compelled to do things, like you were driven by a motor?"
       },
-      "neural_score": 0.508275125579915,
+      "neural_score": 0.5082750423474705,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6858,7 +6858,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry that something bad might happen to my parents"
       },
-      "neural_score": 0.508133343700071,
+      "neural_score": 0.5081334754560217,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -6873,7 +6873,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is afraid of having anxiety (or panic) attacks"
       },
-      "neural_score": 0.507974794581437,
+      "neural_score": 0.5079748959677751,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6890,7 +6890,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like he/she is going crazy"
       },
-      "neural_score": 0.5077905997007596,
+      "neural_score": 0.5077906722858069,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -6907,7 +6907,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I worry about other people liking me"
       },
-      "neural_score": 0.507738081283323,
+      "neural_score": 0.5077381233706921,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6924,7 +6924,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you felt very angry a lot of the time? How about often acted in an angry or sarcastic manner?"
       },
-      "neural_score": 0.5069208561094601,
+      "neural_score": 0.5069208510355402,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -6942,7 +6942,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5068470972959919,
+      "neural_score": 0.5068470775294074,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6959,7 +6959,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like passing out"
       },
-      "neural_score": 0.5067747166896783,
+      "neural_score": 0.506774665879882,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6976,7 +6976,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "I experience a general sense of emptiness"
       },
-      "neural_score": 0.5066654221329471,
+      "neural_score": 0.5066654517252672,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -6993,7 +6993,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": 0.5065258308034836,
+      "neural_score": 0.5065258316619438,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -7011,7 +7011,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you often been distrustful of other people?"
       },
-      "neural_score": -0.5064751037374545,
+      "neural_score": -0.5064750388780961,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -7029,7 +7029,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about being as good as other kids"
       },
-      "neural_score": 0.5062233495477981,
+      "neural_score": 0.50622333558555,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7046,7 +7046,7 @@
         "instrument": "SCARED English (adult)",
         "text": "It is hard for me to talk with people I don\u2019t know well"
       },
-      "neural_score": 0.5057511583593982,
+      "neural_score": 0.5057511627168221,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -7063,7 +7063,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": 0.5057023572765408,
+      "neural_score": 0.505702363311209,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7080,7 +7080,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you made desperate efforts to avoid feeling abandoned or being abandoned (e.g., repeatedly called someone to reassure yourself that he or she still cared, begged them not to leave you, clung to them physically)? "
       },
-      "neural_score": -0.5055826560018111,
+      "neural_score": -0.5055826071390878,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -7098,7 +7098,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is a worrier"
       },
-      "neural_score": 0.5055755878608207,
+      "neural_score": 0.5055757416462091,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7115,7 +7115,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been able to enjoy your normal day-to-day activities?"
       },
-      "neural_score": 0.5053836486321881,
+      "neural_score": 0.5053836775073366,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -7132,7 +7132,7 @@
         "instrument": "MacLean Screening Instrument for BPD English",
         "text": "Have you been extremely moody?"
       },
-      "neural_score": -0.5050094868634187,
+      "neural_score": -0.5050094949221914,
       "verdict": "BLOCKED",
       "constraints": [
         "binary_ordinal_mismatch",
@@ -7150,7 +7150,7 @@
         "instrument": "GHQ 12 English",
         "text": "Lost much sleep over worry?"
       },
-      "neural_score": 0.5044465812388937,
+      "neural_score": 0.5044466261395011,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -7168,7 +7168,7 @@
         "instrument": "GHQ 12 English",
         "text": "Felt capable of making decisions about things?"
       },
-      "neural_score": 0.5037386837285068,
+      "neural_score": 0.5037386560333348,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -7185,7 +7185,7 @@
         "instrument": "SCARED English (adult)",
         "text": "When I get frightened, I feel like I am choking"
       },
-      "neural_score": -0.5035597811396944,
+      "neural_score": -0.5035598713249637,
       "verdict": "MATCH",
       "constraints": []
     },
@@ -7200,7 +7200,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child gets really frightened for no reason at all"
       },
-      "neural_score": 0.5033738146157847,
+      "neural_score": 0.5033738855090973,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7217,7 +7217,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is with other children or adults and he/she has to do something while they watch him/her (for example: read aloud, speak, play a game, play a sport)"
       },
-      "neural_score": -0.5031708532410692,
+      "neural_score": -0.5031708171150606,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7234,7 +7234,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling reasonably happy, all things considered"
       },
-      "neural_score": -0.503098291496434,
+      "neural_score": -0.5030983003609084,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -7251,7 +7251,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about what is going to happen in the future"
       },
-      "neural_score": 0.5025902554015587,
+      "neural_score": 0.5025903578362281,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7268,7 +7268,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you feel restless or fidgety?"
       },
-      "neural_score": 0.5020235324614617,
+      "neural_score": 0.5020234227067256,
       "verdict": "BLOCKED",
       "constraints": [
         "construct_domain_disjoint"
@@ -7285,7 +7285,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about things that have already happened"
       },
-      "neural_score": -0.5017818123400185,
+      "neural_score": -0.5017819562911169,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7302,7 +7302,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child is nervous"
       },
-      "neural_score": 0.501666103159595,
+      "neural_score": 0.5016661452091683,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7319,7 +7319,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, his/her heart beats fast"
       },
-      "neural_score": 0.5013190471077481,
+      "neural_score": 0.5013191731513943,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7336,7 +7336,7 @@
         "instrument": "De Jong Gierveld Loneliness Scale English",
         "text": "There are enough people I feel close to"
       },
-      "neural_score": -0.5012915658570691,
+      "neural_score": -0.5012914935574926,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains",
@@ -7354,7 +7354,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like throwing up"
       },
-      "neural_score": 0.5011555613481354,
+      "neural_score": 0.5011555171356143,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7371,7 +7371,7 @@
         "instrument": "Adult ADHD Self-Report Scale English",
         "text": "How often do you have difficulty keeping your attention when you are doing boring or repetitive work?"
       },
-      "neural_score": -0.5011257845757153,
+      "neural_score": -0.501125737540292,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch",
@@ -7389,7 +7389,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child feels nervous when he/she is going to parties, dances, or any place where there will be people that he/she doesn\u2019t know well"
       },
-      "neural_score": 0.5006399356014924,
+      "neural_score": 0.5006399100093528,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7406,7 +7406,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I am scared to go to school"
       },
-      "neural_score": 0.5004775950763165,
+      "neural_score": 0.5004775945031261,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -7423,7 +7423,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she sweats a lot"
       },
-      "neural_score": 0.5004316443823766,
+      "neural_score": 0.500431703272201,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7440,7 +7440,7 @@
         "instrument": "SCARED English (adult)",
         "text": "I have nightmares about something bad happening to me"
       },
-      "neural_score": 0.5003474056997663,
+      "neural_score": 0.5003474290578815,
       "verdict": "UNCERTAIN",
       "constraints": [
         "adjacent_construct_domains"
@@ -7457,7 +7457,7 @@
         "instrument": "GHQ 12 English",
         "text": "Been feeling reasonably happy, all things considered"
       },
-      "neural_score": -0.50025701750221,
+      "neural_score": -0.5002570570696031,
       "verdict": "BLOCKED",
       "constraints": [
         "relative_anchoring_mismatch"
@@ -7474,7 +7474,7 @@
         "instrument": "SCARED English (child)",
         "text": "When my child gets frightened, he/she feels like passing out"
       },
-      "neural_score": 0.5002482552779328,
+      "neural_score": 0.5002482709304102,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"
@@ -7491,7 +7491,7 @@
         "instrument": "SCARED English (child)",
         "text": "My child worries about being as good as other kids"
       },
-      "neural_score": 0.500032222479722,
+      "neural_score": 0.5000323438515076,
       "verdict": "BLOCKED",
       "constraints": [
         "perspective_mismatch"

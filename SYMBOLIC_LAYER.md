@@ -69,9 +69,34 @@ The symbolic layer is a pure post-processing step. Zero changes to Harmony core.
 
 ## Quickstart
 
+Requires **Python 3.10.11** — `torch==2.2.2` is not available for Python 3.12+ on PyPI. The Docker image and the conda install below both pin 3.10.11.
+
+### Docker (recommended)
+
 ```bash
 git clone https://github.com/nikspona/harmony
 cd harmony
+docker compose build
+docker compose run --rm symbolic-demo
+```
+
+Other commands:
+
+```bash
+docker compose run --rm symbolic-eval          # precision/recall evaluation
+docker compose run --rm harmony                  # full test suite
+docker compose run --rm symbolic-demo python -c "from harmony.symbolic import SymbolicFilter; print(SymbolicFilter())"
+```
+
+The first run downloads the sentence-transformer model (~500 MB) into the `harmony_models` Docker volume; later runs reuse that cache.
+
+### Local install
+
+```bash
+git clone https://github.com/nikspona/harmony
+cd harmony
+conda create -n harmony-symbolic python=3.10.11 -y
+conda activate harmony-symbolic
 pip install -e .
 pip install clingo pyyaml
 ```
